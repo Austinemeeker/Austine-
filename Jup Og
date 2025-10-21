@@ -1,0 +1,8 @@
+echo "# Austine-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Austinemeeker/Austine-.git
+git push -u origin main
+git push -austine is a billion OG
